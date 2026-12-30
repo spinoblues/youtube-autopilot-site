@@ -164,6 +164,13 @@
   </div>
 
   <p class="notice">Mila Blanc is an AI-generated creator. These are curated picks she loves the look of, not personal product reviews. Shop links go to Amazon.ae; the kit link goes to Whop.</p>
+  <a class="kit" id="mila-looks" href="looks/" style="display:none">
+    <span class="km">mb</span>
+    <span class="kt"><span class="kk">Color combinations</span><span class="kn">Outfit looks</span><span class="kw">Shop similar pieces for each look</span></span>
+    <span class="kb">See looks</span>
+  </a>
+  <script>fetch("looks/",{method:"HEAD"}).then(function(r){if(r.ok)document.getElementById("mila-looks").style.display=""}).catch(function(){});</script>
+
   <a class="kit" href="https://whop.com/instagram-12bd/the-mila-blanc-kit-build-your-own-ai-influencer" target="_blank" rel="noopener">
     <span class="km">mb</span>
     <span class="kt"><span class="kk">Build your own AI creator</span><span class="kn">The Mila Blanc Kit</span><span class="kw">How I'm made: 21-page guide, 58 prompts &amp; an n8n template</span></span>
